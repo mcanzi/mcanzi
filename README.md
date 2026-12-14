@@ -1,23 +1,39 @@
-## Hello 👋
+# Massimiliano Canzi
 
 I am a Data Scientist and LingLab Manager at the Department of Linguistics of the University of Konstanz. I work on multimodal speech perception, acoustic phonetics and physiological methods, and I teach statistics in R.
 
-### 📚 Teaching materials
+## R packages
 
-- 📊 [Statistics](https://github.com/mcanzi/statistics)
-- 📈 [Advanced Statistics](https://github.com/mcanzi/advanced_statistics)
-- 🔍 [Forensic Speech Science](https://github.com/mcanzi/fss)
+<p align="center">
+  <a href="https://mcanzi.de/simling/"><img src="https://raw.githubusercontent.com/mcanzi/simling/main/man/figures/logo.png" width="112" alt="simling logo, an orange cut in half" /></a>
+  <a href="https://mcanzi.de/glasses3/"><img src="https://raw.githubusercontent.com/mcanzi/glasses3/main/man/figures/logo.png" width="112" alt="glasses3 logo, three fly agarics" /></a>
+  <a href="https://mcanzi.de/silverback/"><img src="https://raw.githubusercontent.com/mcanzi/silverback/main/man/figures/logo.png" width="112" alt="silverback logo, a flowering Hagenia branch" /></a>
+  <a href="https://mcanzi.de/konstats/"><img src="https://raw.githubusercontent.com/mcanzi/konstats/main/man/figures/logo.png" width="112" alt="konstats logo, a Bodensee forget-me-not" /></a>
+  <a href="https://rafflesia-chess.github.io/rafflesia-r/"><img src="https://raw.githubusercontent.com/rafflesia-chess/rafflesia-r/main/man/figures/logo.png" width="112" alt="rafflesia logo, a red flower with five spotted petals and a white chess knight in its cup" /></a>
+  <a href="https://mcanzi.de/tidycrates/"><img src="https://raw.githubusercontent.com/mcanzi/tidycrates/main/man/figures/logo.png" width="112" alt="tidycrates logo, a record sleeve with a glacier and a sun, and a record sliding out" /></a>
+</p>
 
-### 📦 R packages
+| Package | Content |
+|---|---|
+| [simling](https://github.com/mcanzi/simling) | Simulated linguistic data for teaching statistics, on [CRAN](https://CRAN.R-project.org/package=simling) |
+| [glasses3](https://github.com/mcanzi/glasses3) | Reads and plots recordings of the Tobii Pro Glasses 3 eye tracker |
+| [silverback](https://github.com/mcanzi/silverback) | Turns exports of the Gorilla Experiment Builder into tidy tibbles |
+| [konstats](https://github.com/mcanzi/konstats) | Exercise sheets and helpers of the two statistics courses below |
+| [rafflesia](https://github.com/rafflesia-chess/rafflesia-r) | Reads, analyses and draws chess games |
+| [tidycrates](https://github.com/mcanzi/tidycrates) | Tidy data from the Discogs API |
 
-- 👓 [glasses3](https://github.com/mcanzi/glasses3): reads recordings from the Tobii Pro Glasses 3 wearable eye tracker into R ([documentation](https://mcanzi.de/glasses3/)).
-- 🌼 [konstats](https://github.com/mcanzi/konstats): an open course in statistics for linguists ([documentation](https://mcanzi.de/konstats/)).
-- 🦍 [silverback](https://github.com/mcanzi/silverback): turns messy Gorilla Experiment Builder downloads into tidy, analysis-ready tibbles of trials, questionnaires and participants, with data checks and anonymised export ([documentation](https://mcanzi.de/silverback/)).
-- 🎲 [simling](https://github.com/mcanzi/simling): simulated linguistic data for teaching ([documentation](https://mcanzi.de/simling/)).
-- 💿 [tidycrates](https://github.com/mcanzi/tidycrates): tidy data from the Discogs API ([documentation](https://mcanzi.de/tidycrates/)).
+## Open courses
 
-### 🔗 Elsewhere
+| <img src="https://raw.githubusercontent.com/mcanzi/statistics/main/logo.svg" width="150" alt="A pangolin drawn in ink, with a scatter plot behind it" /> | <img src="https://raw.githubusercontent.com/mcanzi/advanced_statistics/main/logo.svg" width="150" alt="An Alpine ibex drawn in ink, on a ridge shaped like a smooth curve" /> | <img src="https://raw.githubusercontent.com/mcanzi/fss/main/logo.svg" width="150" alt="A barn owl drawn in ink, with a speech waveform behind it" /> |
+|:---:|:---:|:---:|
+| [Statistics](https://github.com/mcanzi/statistics) | [Advanced Statistics](https://github.com/mcanzi/advanced_statistics) | [Forensic Speech Science](https://github.com/mcanzi/fss) |
+| From data wrangling to mixed models | GAMMs, random forests, power, factor and cluster analysis | Speaker comparison, earwitnesses and authorship |
+| [Slides](https://mcanzi.de/statistics/01_course_introduction.html) | [Slides](https://mcanzi.de/advanced_statistics/01_refresher.html) | [Slides](https://mcanzi.de/fss/01_course_introduction.html) |
 
-- 🎓 [Google Scholar](https://scholar.google.com/citations?hl=en&user=w03Fq8oAAAAJ)
-- 🏠 [Personal website](https://mcanzi.de)
-- 🔧 [r-universe](https://mcanzi.r-universe.dev/packages)
+## Chess
+
+[Rafflesia](https://github.com/rafflesia-chess/rafflesia) is a small chess engine with a neural network, in one JavaScript file. [Play against it](https://rafflesia-chess.github.io/) in the browser.
+
+## Links
+
+[Website](https://mcanzi.de), [Google Scholar](https://scholar.google.com/citations?hl=en&user=w03Fq8oAAAAJ) and [R-universe](https://mcanzi.r-universe.dev/packages)
