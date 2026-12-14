@@ -24,11 +24,17 @@ I am a Data Scientist and LingLab Manager at the Department of Linguistics of th
 
 ## Open courses
 
-| <img src="https://raw.githubusercontent.com/mcanzi/statistics/main/logo.svg" width="150" alt="A pangolin drawn in ink, with a scatter plot behind it" /> | <img src="https://raw.githubusercontent.com/mcanzi/advanced_statistics/main/logo.svg" width="150" alt="An Alpine ibex drawn in ink, on a ridge shaped like a smooth curve" /> | <img src="https://raw.githubusercontent.com/mcanzi/fss/main/logo.svg" width="150" alt="A barn owl drawn in ink, with a speech waveform behind it" /> |
-|:---:|:---:|:---:|
-| [Statistics](https://github.com/mcanzi/statistics) | [Advanced Statistics](https://github.com/mcanzi/advanced_statistics) | [Forensic Speech Science](https://github.com/mcanzi/fss) |
-| From data wrangling to mixed models | GAMMs, random forests, power, factor and cluster analysis | Speaker comparison, earwitnesses and authorship |
-| [Slides](https://mcanzi.de/statistics/01_course_introduction.html) | [Slides](https://mcanzi.de/advanced_statistics/01_refresher.html) | [Slides](https://mcanzi.de/fss/01_course_introduction.html) |
+<p align="center">
+  <a href="https://mcanzi.de/statistics/01_course_introduction.html"><img src="https://raw.githubusercontent.com/mcanzi/statistics/main/logo.svg" width="112" alt="Statistics logo, a hexagon with the Greek letter beta, the slope of a regression" /></a>
+  <a href="https://mcanzi.de/advanced_statistics/01_refresher.html"><img src="https://raw.githubusercontent.com/mcanzi/advanced_statistics/main/logo.svg" width="112" alt="Advanced Statistics logo, a hexagon with s(x), the smooth term of an additive model" /></a>
+  <a href="https://mcanzi.de/fss/01_course_introduction.html"><img src="https://raw.githubusercontent.com/mcanzi/fss/main/logo.svg" width="112" alt="Forensic Speech Science logo, a hexagon with a schwa, the vowel of a filled pause" /></a>
+</p>
+
+| Course | Content |
+|---|---|
+| [Statistics](https://github.com/mcanzi/statistics) | From data wrangling to mixed models ([slides](https://mcanzi.de/statistics/01_course_introduction.html)) |
+| [Advanced Statistics](https://github.com/mcanzi/advanced_statistics) | GAMMs, random forests, power, factor and cluster analysis ([slides](https://mcanzi.de/advanced_statistics/01_refresher.html)) |
+| [Forensic Speech Science](https://github.com/mcanzi/fss) | Speaker comparison, earwitnesses and authorship ([slides](https://mcanzi.de/fss/01_course_introduction.html)) |
 
 ## Chess
 
