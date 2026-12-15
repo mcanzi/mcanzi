@@ -8,7 +8,7 @@ I am a Data Scientist and LingLab Manager at the Department of Linguistics of th
   <a href="https://mcanzi.de/simling/"><img src="https://raw.githubusercontent.com/mcanzi/simling/main/man/figures/logo.png" width="112" alt="simling logo, a pangolin in a forest under a full moon" /></a>
   <a href="https://mcanzi.de/glasses3/"><img src="https://raw.githubusercontent.com/mcanzi/glasses3/main/man/figures/logo.png" width="112" alt="glasses3 logo, an orangutan with glasses hanging from a branch" /></a>
   <a href="https://mcanzi.de/silverback/"><img src="https://raw.githubusercontent.com/mcanzi/silverback/main/man/figures/logo.png" width="112" alt="silverback logo, a silverback gorilla in a forest" /></a>
-  <a href="https://mcanzi.de/konstats/"><img src="https://raw.githubusercontent.com/mcanzi/konstats/main/man/figures/logo.png" width="112" alt="konstats logo, a capybara in front of the harbour of Konstanz" /></a>
+  <a href="https://mcanzi.de/konstats/"><img src="https://raw.githubusercontent.com/mcanzi/konstats/main/man/figures/logo.png" width="112" alt="konstats logo, a sifaka on a branch, with baobabs under the night sky" /></a>
   <a href="https://rafflesia-chess.github.io/rafflesia-r/"><img src="https://raw.githubusercontent.com/rafflesia-chess/rafflesia-r/main/man/figures/logo.png" width="112" alt="rafflesia logo, a white chess knight in a forest with red rafflesia flowers" /></a>
   <a href="https://mcanzi.de/tidycrates/"><img src="https://raw.githubusercontent.com/mcanzi/tidycrates/main/man/figures/logo.png" width="112" alt="tidycrates logo, a Saint Bernard in the mountains with a record in its mouth" /></a>
 </p>
