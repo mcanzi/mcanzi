@@ -22,13 +22,15 @@ I am a Data Scientist and LingLab Manager at the Department of Linguistics of th
 | [rafflesia](https://github.com/rafflesia-chess/rafflesia-r) | Reads, analyses and draws chess games |
 | [tidycrates](https://github.com/mcanzi/tidycrates) | Tidy data from the Discogs API |
 
-## Open courses
+## Agent skill
 
 <p align="center">
-  <a href="https://mcanzi.de/statistics/01_course_introduction.html"><img src="https://raw.githubusercontent.com/mcanzi/statistics/main/logo.png" width="112" alt="Statistics logo, the Greek letter beta, the slope of a regression, in front of green leaves" /></a>
-  <a href="https://mcanzi.de/advanced_statistics/01_refresher.html"><img src="https://raw.githubusercontent.com/mcanzi/advanced_statistics/main/logo.png" width="112" alt="Advanced Statistics logo, s(x), the smooth term of an additive model, in front of blue trees" /></a>
-  <a href="https://mcanzi.de/fss/01_course_introduction.html"><img src="https://raw.githubusercontent.com/mcanzi/fss/main/logo.png" width="112" alt="Forensic Speech Science logo, a schwa, the vowel of a filled pause, in front of a violet moon" /></a>
+  <a href="https://github.com/mcanzi/linguistics-agents"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-agents/main/.claude-plugin/icon.png" width="130" alt="linguistics-agents logo, three sifakas at a desk with a book and a laptop showing a waveform, with baobabs under the night sky" /></a>
 </p>
+
+[linguistics-agents](https://github.com/mcanzi/linguistics-agents) helps linguists document a study and check whether someone else can reproduce its results. Its skill, linguistics-research, sets up coding agents for reproducible research in linguistics, and each project has scripts that collaborators can run without an agent or an AI account.
+
+## Open courses
 
 | Course | Content |
 |---|---|
