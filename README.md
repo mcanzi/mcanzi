@@ -22,13 +22,17 @@ I am a Data Scientist and LingLab Manager at the Department of Linguistics of th
 | [rafflesia](https://github.com/rafflesia-chess/rafflesia-r) | Reads, analyses and draws chess games |
 | [tidycrates](https://github.com/mcanzi/tidycrates) | Tidy data from the Discogs API |
 
-## Agent skill
+## Agent skills
 
 <p align="center">
   <a href="https://github.com/mcanzi/linguistics-agents"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-agents/main/.claude-plugin/icon.png" width="130" alt="linguistics-agents logo, three sifakas at a desk with a book and a laptop showing a waveform, with baobabs under the night sky" /></a>
+  <a href="https://github.com/mcanzi/linguistics-research"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-research/main/.claude-plugin/icon.png" width="130" alt="linguistics-research logo, three sifakas reading books on branches in a forest" /></a>
 </p>
 
-[linguistics-agents](https://github.com/mcanzi/linguistics-agents) helps linguists document a study and check whether someone else can reproduce its results. Its skill, linguistics-research, sets up coding agents for reproducible research in linguistics, and each project has scripts that collaborators can run without an agent or an AI account.
+| Repository | Content |
+|---|---|
+| [linguistics-agents](https://github.com/mcanzi/linguistics-agents) | Sets up coding agents for reproducible research in linguistics, with scripts that collaborators can run without an agent or an AI account |
+| [linguistics-research](https://github.com/mcanzi/linguistics-research) | The same research guides without scripts, for planning a study, choosing an analysis or reviewing a manuscript |
 
 ## Open courses
 
