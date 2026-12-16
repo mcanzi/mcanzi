@@ -25,8 +25,8 @@ I am a Data Scientist and LingLab Manager at the Department of Linguistics of th
 ## Agent skills
 
 <p align="center">
-  <a href="https://github.com/mcanzi/linguistics-agents"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-agents/main/.claude-plugin/icon.png" width="130" alt="linguistics-agents logo, three sifakas at a desk with a book and a laptop showing a waveform, with baobabs under the night sky" /></a>
-  <a href="https://github.com/mcanzi/linguistics-research"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-research/main/.claude-plugin/icon.png" width="130" alt="linguistics-research logo, three sifakas reading books on branches in a forest" /></a>
+  <a href="https://github.com/mcanzi/linguistics-agents"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-agents/main/.claude-plugin/icon.jpg" width="130" alt="linguistics-agents logo, three sifakas at a desk with a book and a laptop showing a waveform, with baobabs under the night sky" /></a>
+  <a href="https://github.com/mcanzi/linguistics-research"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-research/main/.claude-plugin/icon.jpg" width="130" alt="linguistics-research logo, three sifakas reading books on branches in a forest" /></a>
 </p>
 
 | Repository | Content |
