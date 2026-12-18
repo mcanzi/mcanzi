@@ -24,6 +24,11 @@ I am a Data Scientist and LingLab Manager at the Department of Linguistics of th
 
 ## Agent skills
 
+<p align="center">
+  <a href="https://github.com/mcanzi/linguistics-agents"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-agents/main/.claude-plugin/icon.png" width="130" alt="linguistics-agents logo, a photo of a mountain at dusk" /></a>
+  <a href="https://github.com/mcanzi/linguistics-research"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-research/main/.claude-plugin/icon.png" width="130" alt="linguistics-research logo, a photo of the sun setting over a city" /></a>
+</p>
+
 | Repository | Content |
 |---|---|
 | [linguistics-agents](https://github.com/mcanzi/linguistics-agents) | Sets up coding agents for reproducible research in linguistics, with scripts that collaborators can run without an agent or an AI account |
