@@ -5,12 +5,12 @@ I am a Data Scientist and LingLab Manager at the Department of Linguistics of th
 ## R packages
 
 <p align="center">
-  <a href="https://mcanzi.de/simling/"><img src="https://raw.githubusercontent.com/mcanzi/simling/main/man/figures/logo.png" width="112" alt="simling logo, a pangolin in a forest under a full moon" /></a>
-  <a href="https://mcanzi.de/glasses3/"><img src="https://raw.githubusercontent.com/mcanzi/glasses3/main/man/figures/logo.png" width="112" alt="glasses3 logo, an orangutan with glasses hanging from a branch" /></a>
-  <a href="https://mcanzi.de/silverback/"><img src="https://raw.githubusercontent.com/mcanzi/silverback/main/man/figures/logo.png" width="112" alt="silverback logo, a silverback gorilla in a forest" /></a>
-  <a href="https://mcanzi.de/konstats/"><img src="https://raw.githubusercontent.com/mcanzi/konstats/main/man/figures/logo.png" width="112" alt="konstats logo, a sifaka on a branch, with baobabs under the night sky" /></a>
-  <a href="https://rafflesia-chess.github.io/rafflesia-r/"><img src="https://raw.githubusercontent.com/rafflesia-chess/rafflesia-r/main/man/figures/logo.png" width="112" alt="rafflesia logo, a white chess knight in a forest with red rafflesia flowers" /></a>
-  <a href="https://mcanzi.de/tidycrates/"><img src="https://raw.githubusercontent.com/mcanzi/tidycrates/main/man/figures/logo.png" width="112" alt="tidycrates logo, a Saint Bernard in the mountains with a record in its mouth" /></a>
+  <a href="https://mcanzi.de/simling/"><img src="https://raw.githubusercontent.com/mcanzi/simling/main/man/figures/logo.png" width="112" alt="simling logo, a photo of painted paper lanterns under the evening sky" /></a>
+  <a href="https://mcanzi.de/glasses3/"><img src="https://raw.githubusercontent.com/mcanzi/glasses3/main/man/figures/logo.png" width="112" alt="glasses3 logo, a photo of two brick walkways over shallow water, meeting in the distance" /></a>
+  <a href="https://mcanzi.de/silverback/"><img src="https://raw.githubusercontent.com/mcanzi/silverback/main/man/figures/logo.png" width="112" alt="silverback logo, a photo of a silverback gorilla with its mouth open, among leaves" /></a>
+  <a href="https://mcanzi.de/konstats/"><img src="https://raw.githubusercontent.com/mcanzi/konstats/main/man/figures/logo.png" width="112" alt="konstats logo, a photo of a gable covered in red autumn leaves, with a rooster weathervane" /></a>
+  <a href="https://rafflesia-chess.github.io/rafflesia-r/"><img src="https://raw.githubusercontent.com/rafflesia-chess/rafflesia-r/main/man/figures/logo.png" width="112" alt="rafflesia logo, a photo of a green lizard on a branch" /></a>
+  <a href="https://mcanzi.de/tidycrates/"><img src="https://raw.githubusercontent.com/mcanzi/tidycrates/main/man/figures/logo.png" width="112" alt="tidycrates logo, a photo of coloured panels behind white steel beams" /></a>
 </p>
 
 | Package | Content |
@@ -23,11 +23,6 @@ I am a Data Scientist and LingLab Manager at the Department of Linguistics of th
 | [tidycrates](https://github.com/mcanzi/tidycrates) | Tidy data from the Discogs API |
 
 ## Agent skills
-
-<p align="center">
-  <a href="https://github.com/mcanzi/linguistics-agents"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-agents/main/.claude-plugin/icon.jpg" width="130" alt="linguistics-agents logo, three sifakas at a desk with a book and a laptop showing a waveform, with baobabs under the night sky" /></a>
-  <a href="https://github.com/mcanzi/linguistics-research"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-research/main/.claude-plugin/icon.jpg" width="130" alt="linguistics-research logo, three sifakas reading books on branches in a forest" /></a>
-</p>
 
 | Repository | Content |
 |---|---|
