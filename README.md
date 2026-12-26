@@ -1,0 +1,51 @@
+# Massimiliano Canzi
+
+I am a Data Scientist and LingLab Manager at the Department of Linguistics of the University of Konstanz. I work on multimodal speech perception, acoustic phonetics and physiological methods, and I teach statistics in R.
+
+## R packages
+
+<p align="center">
+  <a href="https://mcanzi.de/simling/"><img src="https://raw.githubusercontent.com/mcanzi/simling/main/man/figures/logo.png" width="112" alt="simling logo, a photo of painted paper lanterns under the evening sky" /></a>
+  <a href="https://mcanzi.de/glasses3/"><img src="https://raw.githubusercontent.com/mcanzi/glasses3/main/man/figures/logo.png" width="112" alt="glasses3 logo, a photo of two brick walkways over shallow water, meeting in the distance" /></a>
+  <a href="https://mcanzi.de/silverback/"><img src="https://raw.githubusercontent.com/mcanzi/silverback/main/man/figures/logo.png" width="112" alt="silverback logo, a photo of a silverback gorilla with its mouth open, among leaves" /></a>
+  <a href="https://mcanzi.de/konstats/"><img src="https://raw.githubusercontent.com/mcanzi/konstats/main/man/figures/logo.png" width="112" alt="konstats logo, a photo of a gable covered in red autumn leaves, with a rooster weathervane" /></a>
+  <a href="https://mcanzi.de/rafflesia-r/"><img src="https://raw.githubusercontent.com/mcanzi/rafflesia-r/main/man/figures/logo.png" width="112" alt="rafflesia logo, a photo of a green lizard on a branch" /></a>
+  <a href="https://mcanzi.de/tidycrates/"><img src="https://raw.githubusercontent.com/mcanzi/tidycrates/main/man/figures/logo.png" width="112" alt="tidycrates logo, a photo of coloured panels behind white steel beams" /></a>
+</p>
+
+| Package | Content |
+|---|---|
+| [simling](https://github.com/mcanzi/simling) | Simulated linguistic data for teaching statistics, on [CRAN](https://CRAN.R-project.org/package=simling) |
+| [glasses3](https://github.com/mcanzi/glasses3) | Reads and plots recordings of the Tobii Pro Glasses 3 eye tracker |
+| [silverback](https://github.com/mcanzi/silverback) | Turns exports of the Gorilla Experiment Builder into tidy tibbles |
+| [konstats](https://github.com/mcanzi/konstats) | Exercise sheets and helpers of the two statistics courses below |
+| [rafflesia](https://github.com/mcanzi/rafflesia-r) | Reads, analyses and draws chess games |
+| [tidycrates](https://github.com/mcanzi/tidycrates) | Tidy data from the Discogs API |
+
+## Agent skills
+
+<p align="center">
+  <a href="https://github.com/mcanzi/linguistics-agents"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-agents/main/.claude-plugin/icon.png" width="130" alt="linguistics-agents logo, a photo of a mountain at dusk" /></a>
+  <a href="https://github.com/mcanzi/linguistics-research"><img src="https://raw.githubusercontent.com/mcanzi/linguistics-research/main/.claude-plugin/icon.png" width="130" alt="linguistics-research logo, a photo of the sun setting over a city" /></a>
+</p>
+
+| Repository | Content |
+|---|---|
+| [linguistics-agents](https://github.com/mcanzi/linguistics-agents) | Sets up coding agents for reproducible research in linguistics, with scripts that collaborators can run without an agent or an AI account |
+| [linguistics-research](https://github.com/mcanzi/linguistics-research) | The same research guides without scripts, for planning a study, choosing an analysis or reviewing a manuscript |
+
+## Open courses
+
+| Course | Content |
+|---|---|
+| [Statistics](https://mcanzi.de/statistics/) | From data wrangling to mixed models ([slides](https://mcanzi.de/statistics/01_course_introduction.html)) |
+| [Advanced Statistics](https://mcanzi.de/advanced_statistics/) | GAMMs, random forests, power, factor and cluster analysis ([slides](https://mcanzi.de/advanced_statistics/01_refresher.html)) |
+| [Forensic Speech Science](https://mcanzi.de/fss/) | Speaker comparison, earwitnesses and authorship ([slides](https://mcanzi.de/fss/01_course_introduction.html)) |
+
+## Chess
+
+[Rafflesia](https://github.com/mcanzi/rafflesia) is a small chess engine with a neural network, in one JavaScript file. [Play against it](https://mcanzi.de/demo/rafflesia/) in the browser.
+
+## Links
+
+[Website](https://mcanzi.de), [Google Scholar](https://scholar.google.com/citations?hl=en&user=w03Fq8oAAAAJ) and [R-universe](https://mcanzi.r-universe.dev/packages)
